@@ -3,7 +3,7 @@
 # Generation of parameter estimates using a reference cohort
   * For samples within the selected reference cohort or another version of GTEx cohort used (The cohort used in this study corresponds to GTEx v7 and hg19 results) , follow all the steps outlined in step 2 (parts (a) and (b)) of the README.md. 
 
-  * This will generate the CVAC (computed variant allele counts) using DNA and RNA sequencing data for your reference cohort used. The final file should like like this. Combine the individual CVAC files generated to one CVAC files across all the samples in your reference cohort. Filter this file to include only positions that have a depth (See DP column below) to include only positions that have greater than 3 reads. This is done so the model has enough data to generate a distribution. If the reference cohort used is sequenced using high coverage data (>100x at all target positions), this threshold can be increased accordingly. 
+  * This will generate the CVAC (Computed Variant Allele Counts) using DNA and RNA sequencing data for your reference cohort used. The final file should like like this. Combine the individual CVAC files generated to one CVAC files across all the samples in your reference cohort. Filter this file to include only positions that have a depth (See DP column below) to include only positions that have greater than 3 reads. This is done so the model has enough data to generate a distribution. If the reference cohort used is sequenced using high coverage data (>100x at all target positions), this threshold can be increased accordingly. 
 
   * The final CVAC file should be tab delimited with the following columns. 
      * CHR:POS  - position for which parameter estimates need to be generated in the format (chrX:2000)
@@ -30,4 +30,4 @@
      * paramter_estimation_global_model.R - The script takes as input the CVAC file for the reference cohort generated above and randomly samples 2000 
        positions to generate parameter estimates used to define a global model. These parameter estimates are used as a proxy for the position and gene  
        models when an incoming sample being tested for X-skew consists of a position or gene for which the reference cohort does not have parameter 
-       estimates generated 
+       estimates generated owing absence of depth of coverage at that location within the reference cohort. 
