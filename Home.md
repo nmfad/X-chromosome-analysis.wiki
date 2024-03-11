@@ -16,7 +16,7 @@
      * Ref_Allele_Freq - Ref_count/DP
      * SAMPLE - name of the sample 
      * GENE  - Gene name
-     An example of the CVAC file generated using the GTEX reference cohort is provided within the examples directory: 
+   * An example of the CVAC file generated using the GTEX reference cohort is provided within the examples directory: 
      GTEX_CVAC_for_parameter_estimate_generation.txt. This file can then be supplied as input to the following scripts located within the examples 
      directory
      * paramter_estimation_pos_specific_bb.R  - The script will generate parameter estimates for every position within the CVAC file using a GAMLSS 
