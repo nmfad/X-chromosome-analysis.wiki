@@ -17,6 +17,17 @@
      * SAMPLE - name of the sample 
      * GENE  - Gene name
      An example of the CVAC file generated using the GTEX reference cohort is provided within the examples directory: 
-     GTEX_CVAC_for_parameter_estimate_generation.txt 
-
-  * 
+     GTEX_CVAC_for_parameter_estimate_generation.txt. This file can then be supplied as input to the following scripts located within the examples 
+     directory
+     * paramter_estimation_pos_specific_bb.R  - The script will generate parameter estimates for every position within the CVAC file using a GAMLSS 
+       model to fit a beta binomial distribution for allelic counts present for every position present within the reference cohort. The distribution 
+       takes into account the allelic counts for a given position across N samples and generates a beta binomial distribution represented using 
+       parameter estimates; muhat and sigmahat for the given position 
+     * paramter_estimation_gene_specific_bb.R - The script will generate parameter estimates for every gene within the CVAC file using a GAMLSS model 
+       to fit a beta binomial distribution for allelic counts for positions within a given gene in the reference cohort. The distribution takes into
+       account the allelic counts for a given gene present in N samples (Notice, for gene model , we sampling positions across the cohort for a given 
+       gene, for the position model above, we were sampling positions across the samples) 
+     * paramter_estimation_global_model.R - The script takes as input the CVAC file for the reference cohort generated above and randomly samples 2000 
+       positions to generate parameter estimates used to define a global model. These parameter estimates are used as a proxy for the position and gene  
+       models when an incoming sample being tested for X-skew consists of a position or gene for which the reference cohort does not have parameter 
+       estimates generated 
