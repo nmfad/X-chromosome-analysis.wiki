@@ -17,7 +17,7 @@
      * SAMPLE - name of the sample 
      * GENE  - Gene name
    * An example of the CVAC file generated using the GTEX reference cohort is provided within the examples directory: 
-     GTEX_CVAC_for_parameter_estimate_generation.txt. This file can then be supplied as input to the following scripts located within the examples 
+     GTEX_CVAC_for_parameter_estimate_generation.txt. This file is then be supplied as input to the following scripts located within the examples 
      directory
      * paramter_estimation_pos_specific_bb.R  - The script will generate parameter estimates for every position within the CVAC file using a GAMLSS 
        model to fit a beta binomial distribution for allelic counts present for every position present within the reference cohort. The distribution 
