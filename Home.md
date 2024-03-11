@@ -1,1 +1,3 @@
-Welcome to the X-chromosome-analysis wiki!
+# Generation of parameter estimates using a reference cohort. 
+
+
